@@ -1,0 +1,30 @@
+{
+  "name": "ollama-rag",
+  "version": "1.0.0",
+  "description": "基于 Ollama + LangChain.js 的本地 RAG 检索增强生成系统",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "ingest": "node src/ingest.js",
+    "start": "node src/index.js",
+    "view-db": "node src/view-db.js"
+  },
+  "keywords": [
+    "rag",
+    "langchain",
+    "ollama",
+    "vector-db",
+    "chroma"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/classic": "^1.0.0",
+    "@langchain/community": "^0.3.17",
+    "@langchain/core": "^0.3.58",
+    "@langchain/textsplitters": "^0.1.0",
+    "chromadb": "^3.4.0",
+    "langchain": "^0.3.17",
+    "ollama": "^0.5.14"
+  }
+}
